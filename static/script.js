@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const p=document.querySelector("textarea");if(p){const c=document.createElement("small");p.after(c);const update=()=>c.textContent=p.value.length.toLocaleString()+" / 32,000 characters";p.addEventListener("input",update);update();}}
